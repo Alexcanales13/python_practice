@@ -1,0 +1,82 @@
+/* One possible solution. Your own colors and sizes are welcome. */
+body {
+    background-color: #eef2ff;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+h1 {
+    font-size: 36px;
+    margin: 0 0 8px;
+}
+
+.page-header {
+    background-color: #233876;
+    color: white;
+    text-align: center;
+    padding: 28px 16px;
+}
+
+.hero-card {
+    background-color: white;
+    border: 2px solid #c7d2fe;
+    border-radius: 12px;
+    padding: 20px;
+    width: 220px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 12px #1e293b15;
+}
+
+.role {
+    color: #4338ca;
+    font-weight: bold;
+}
+
+#training {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 8px 20px 24px;
+    text-align: center;
+}
+
+.hero-list {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 24px 16px;
+}
+
+.hero-link {
+    display: inline-block;
+    background-color: #4338ca;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+}
+
+.hero-link:hover,
+.hero-link:focus-visible {
+    background-color: #312e81;
+}
+
+footer {
+    text-align: center;
+    padding: 12px;
+    color: #475569;
+}
+
+@media (max-width: 500px) {
+    .hero-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-card {
+        width: 100%;
+        max-width: 320px;
+    }
+}

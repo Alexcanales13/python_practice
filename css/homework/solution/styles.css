@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    background-color: #f0fdf4;
+    color: #1f2937;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 36px;
+    margin: 0 0 8px;
+}
+
+.banner {
+    background-color: #166534;
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+
+.pet-card {
+    background-color: white;
+    padding: 20px;
+    border: 2px solid #86efac;
+    border-radius: 12px;
+    width: 220px;
+    box-sizing: border-box;
+}
+
+.animal {
+    color: #166534;
+    font-weight: bold;
+}
+
+#about {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+.pet-list {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 24px 16px;
+}
+
+.pet-link {
+    display: inline-block;
+    background-color: #166534;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+}
+
+.pet-link:hover,
+.pet-link:focus-visible {
+    background-color: #14532d;
+}
+
+footer {
+    text-align: center;
+    padding: 12px;
+}
+
+@media (max-width: 500px) {
+    .pet-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pet-card {
+        width: 100%;
+        max-width: 320px;
+    }
+}

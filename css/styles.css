@@ -1,0 +1,45 @@
+/* HERO ACADEMY — CSS PRACTICE
+   Read css.md first. Complete one mission at a time.
+   Save this file and refresh index.html after every change.
+   Add properties inside the matching braces. Do not edit the HTML yet.
+*/
+
+/* Mission 1: page background, text color, font and default margin */
+body {
+}
+
+/* Mission 2: heading size and centered header */
+h1 {
+}
+
+.page-header {
+}
+
+/* Mission 3: style all three hero cards */
+.hero-card {
+}
+
+/* Mission 4: class selectors, then an ID selector */
+.role {
+}
+
+#training {
+}
+
+/* Mission 5: arrange cards using flexbox */
+.hero-list {
+}
+
+/* Mission 6: style the links and their hover/focus states */
+.hero-link {
+}
+
+.hero-link:hover,
+.hero-link:focus-visible {
+}
+
+/* Mission 7: footer */
+footer {
+}
+
+/* Bonus: experiment with a responsive layout at narrow widths. */
